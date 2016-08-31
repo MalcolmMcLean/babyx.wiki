@@ -11,4 +11,12 @@ Baby X is designed to be used with the Baby X resource compiler, a standalone pr
 The Linux bindings are a bit behind, though as the name suggests, Baby X was originally developed on Linux. 
 
 
+Here are the files which can be made portable easily:
 
+BBX_Button.c		BBX_ListBox.c		bbx_graphicssupport.c
+BBX_Checkbox.c		BBX_Menubar.c		datepicker.c
+BBX_Colours.c		BBX_MessageBox.c	fixedfont.c
+BBX_EditBox.c		BBX_RadioBox.c		tabpanel.c
+BBX_FilePicker.c	BBX_ScrollPanel.c	tabpaneltest.c
+BBX_Font.c		BBX_Spinner.c		verattf.c
+BBX_LineEdit.c		bbx_graphicscontext.c
