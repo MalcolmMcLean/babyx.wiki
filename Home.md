@@ -6,6 +6,13 @@ The idea is that Baby X will be a simple, lightweight  windowing system, and it 
 
 Currently I'm trying to get the codebase into some sort of order. There are two real programs, BabyBridge, a playable contract bridge game, and WordCatch, which was designed to test out audio and realtime animations. It mocks up a little mobile phone game quite nicely.
 
+Working towards v0.4. The goals for 0.4:
+
+  Integrate Windows and Linux.
+  Widgets working.
+  Audio system working on Windows and Linux.
+  Documentation started.
+
 Baby X is designed to be used with the Baby X resource compiler, a standalone project - you don't need to be developing for Baby X to find the resource compiler useful, but you will need the resource compiler to get images and fonts into Baby X.
 
 The Linux bindings are a bit behind, though as the name suggests, Baby X was originally developed on Linux. 
