@@ -10,6 +10,8 @@ Baby X is designed to be used with the Baby X resource compiler, a standalone pr
 
 The Linux bindings are a bit behind, though as the name suggests, Baby X was originally developed on Linux. 
 
+But Linux and Windows are now starting to merge, currently you compile from linux or windows directories
+No audio for Linux yet.
 
 Here are the files which can be made portable easily:
 
